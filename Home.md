@@ -138,7 +138,7 @@ We have alsmost finished with our django setup and now we will go ahead and inte
 	```
         npm install react react-dom
 	```
-- Now create webpack.config.json in static directory and add following code snippet.
+- Now create webpack.config.js in static directory and add following code snippet.
 	```javascript
 	const path = require('path');
 
